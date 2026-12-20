@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Studyo 2026 · İstanbul'dan mobil oyunlar</title>
-<meta name="description" content="Studyo 2026, yerel kültürü sıcak ve keyifli mobil oyunlara dönüştüren bir oyun stüdyosu. Seyyar Kokoreççi: İstanbul, Knotty: Yarn Weave ve Print & Craft Tycoon.">
+<meta name="description" content="Studyo 2026, yerel kültürü sıcak ve keyifli mobil oyunlara dönüştüren bir oyun stüdyosu. Anadolu Ticaret İmparatorluğu, Seyyar Kokoreççi: İstanbul, Knotty: Yarn Weave ve Print & Craft Tycoon.">
 <meta name="theme-color" content="#140e0a">
 <meta property="og:title" content="Studyo 2026">
 <meta property="og:description" content="İstanbul'dan sıcak, keyifli mobil oyunlar.">
@@ -66,6 +66,10 @@ nav .links a{text-decoration:none}
 .game .inner>div,.hero .wrap>div{min-width:0}
 .g-kok{background:radial-gradient(80% 90% at 0% 0%,#7a1810 0%,transparent 60%),linear-gradient(160deg,#2a0d0a,#12080b 70%)}
 .g-knot{background:radial-gradient(80% 90% at 100% 0%,#8a5a2a 0%,transparent 60%),linear-gradient(160deg,#2b1d12,#17100b 70%)}
+.g-ana{background:radial-gradient(80% 90% at 100% 0%,#8a5a12 0%,transparent 60%),linear-gradient(160deg,#121a3a,#0b0f22 70%)}
+.g-ana .feats li:before{background:linear-gradient(145deg,#f2b84b,#ffd76a)}
+.g-ana .btn.primary{background:#f2b84b;border-color:#f2b84b;color:#1d1402;box-shadow:0 10px 30px rgba(242,184,75,.3)}
+.chip.new{color:#ffd76a;border-color:rgba(255,215,106,.45)}
 .g-pc{background:radial-gradient(80% 90% at 0% 0%,#1d4a6e 0%,transparent 60%),linear-gradient(160deg,#0f1c27,#0b1016 70%)}
 .g-top{display:flex;align-items:center;gap:16px}
 .g-top img{width:76px;height:76px;border-radius:19px;box-shadow:0 10px 26px rgba(0,0,0,.5)}
@@ -117,7 +121,7 @@ footer a:hover{color:var(--text)}
       <a class="btn" href="#iletisim">Bize ulaş</a>
     </div>
     <div class="stats">
-      <div><b>3</b><span>oyun</span></div>
+      <div><b>4</b><span>oyun</span></div>
       <div><b>3</b><span>App Store'da</span></div>
       <div><b>%100</b><span>ücretsiz indir</span></div>
     </div>
@@ -125,7 +129,7 @@ footer a:hover{color:var(--text)}
   <div class="fan" aria-hidden="true">
     <img class="a" src="img/knot_1.jpg" alt="">
     <img class="b" src="img/kok_1.jpg" alt="">
-    <img class="c" src="img/kok_5.jpg" alt="">
+    <img class="c" src="img/ana_2.jpg" alt="">
   </div>
 </div></header>
 
@@ -144,6 +148,35 @@ footer a:hover{color:var(--text)}
     <h2 class="section-title">Oyunlarımız</h2>
     <p>Görselleri kaydırarak oyunların içine göz at.</p>
   </div>
+
+  <article class="game g-ana" id="anadolu"><div class="inner">
+    <div>
+      <div class="g-top">
+        <img src="img/anadolu.png" alt="Anadolu Ticaret İmparatorluğu simgesi">
+        <div><h3>Anadolu Ticaret İmparatorluğu</h3><div class="sub">Fabrika ve ticaret işletme oyunu</div></div>
+      </div>
+      <p class="desc">Rize'de küçük bir çay atölyesiyle başla, Anadolu'nun en büyük ticaret holdingini kur. Üretim hattını büyüt, şehirleri aç, malını Türkiye'nin dört bir yanına sat.</p>
+      <ul class="feats">
+        <li>10 şehirde 10 farklı ürün: çaydan lokuma, ipekten fındığa</li>
+        <li>Fabrikanı yükselt, ekip kur, kendi kendine kazandır</li>
+        <li>Günlük işler, sandıklar ve oyuncular arası sıralama</li>
+      </ul>
+      <div class="chips"><span class="chip new">Çok yakında</span><span class="chip">Ücretsiz</span><span class="chip">iPhone</span><span class="chip">Türkçe</span></div>
+      <div class="cta">
+        <a class="btn primary" href="/anadolu/">Oyun sayfası</a>
+      </div>
+    </div>
+    <div>
+      <div class="gallery">
+        <img src="img/ana_1.jpg" alt="Giriş ekranı" loading="lazy">
+        <img src="img/ana_2.jpg" alt="Fabrika üretim hattı" loading="lazy">
+        <img src="img/ana_3.jpg" alt="Anadolu haritası" loading="lazy">
+        <img src="img/ana_4.jpg" alt="Fabrika temaları" loading="lazy">
+        <img src="img/ana_5.jpg" alt="Şehirler" loading="lazy">
+      </div>
+      <div class="hint">kaydır →</div>
+    </div>
+  </div></article>
 
   <article class="game g-kok"><div class="inner">
     <div>
@@ -243,12 +276,14 @@ footer a:hover{color:var(--text)}
   </div>
   <div>
     <h4>Oyunlar</h4>
+    <a href="/anadolu/">Anadolu Ticaret</a>
     <a href="/seyyar-kokorecci/">Seyyar Kokoreççi</a>
     <a href="/knotty-yarn-weave/">Knotty: Yarn Weave</a>
     <a href="/printcraft/">Print &amp; Craft Tycoon</a>
   </div>
   <div>
     <h4>Gizlilik</h4>
+    <a href="/anadolu/gizlilik.html">Anadolu Ticaret</a>
     <a href="/seyyar-kokorecci/privacy.html">Kokoreççi</a>
     <a href="/knotty-yarn-weave/privacy.html">Knotty</a>
     <a href="/printcraft/privacy.html">Print &amp; Craft</a>

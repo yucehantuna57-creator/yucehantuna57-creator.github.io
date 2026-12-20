@@ -1,29 +1,104 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anadolu Ticaret İmparatorluğu — Destek</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anadolu Ticaret İmparatorluğu · Studyo 2026</title>
+<meta name="description" content="Rize'de küçük bir çay atölyesiyle başla, Anadolu'nun en büyük ticaret holdingini kur. Destek, sık sorulanlar ve gizlilik.">
+<meta name="theme-color" content="#0b0f22">
+<meta property="og:title" content="Anadolu Ticaret İmparatorluğu">
+<meta property="og:description" content="Fabrikanı kur, Anadolu'yu fethet. Çok yakında App Store'da, ücretsiz.">
+<meta property="og:image" content="https://yucehantuna57-creator.github.io/img/ana_1.jpg">
+<link rel="icon" href="/img/anadolu.png">
 <style>
-  body { font-family: -apple-system, system-ui, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1b2233; }
-  h1 { font-size: 1.6em; } h2 { font-size: 1.15em; margin-top: 1.6em; }
-  img { width: 120px; border-radius: 26px; }
+:root{--bg:#0b0f22;--text:#f4efe4;--muted:#aeb3c6;--gold:#f2b84b;--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+a{color:var(--gold)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(11,15,34,.75);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;color:var(--text)}
+.logo{height:30px;padding:0 8px;border-radius:9px;background:linear-gradient(145deg,#ff7a2f,#b8390a);display:grid;place-items:center;color:#fff;font-weight:900;font-size:12.5px}
+nav .links a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:16px}
+.hero{padding:44px 0 28px;background:radial-gradient(80% 70% at 50% 0%,#5a3a0a 0%,transparent 70%)}
+.top{display:flex;align-items:center;gap:18px}
+.top img{width:96px;height:96px;border-radius:24px;box-shadow:0 12px 30px rgba(0,0,0,.5)}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.1;letter-spacing:-.02em}
+.sub{color:var(--gold);font-weight:600;margin-top:4px}
+.lead{color:#e3dccd;font-size:17px;margin-top:18px;max-width:36em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{font-size:12.5px;font-weight:700;border-radius:999px;padding:4px 11px;border:1px solid var(--line);background:rgba(255,255,255,.05)}
+.chip.new{color:#ffd76a;border-color:rgba(255,215,106,.45)}
+.gallery{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 2px 14px;scrollbar-width:none}
+.gallery::-webkit-scrollbar{display:none}
+.gallery img{flex:0 0 auto;width:180px;border-radius:20px;scroll-snap-align:start;box-shadow:0 16px 36px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.08)}
+section{padding:22px 0}
+h2{font-size:22px;margin-bottom:10px}
+.faq p{color:var(--muted);margin:10px 0}
+.faq b{color:var(--text)}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:14px;background:var(--gold);color:#1d1402;margin-top:6px}
+.others{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.other{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text);border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:18px;padding:12px}
+.other img{width:52px;height:52px;border-radius:13px}
+.other span{font-size:14.5px;font-weight:700;line-height:1.3}
+.other small{display:block;color:var(--muted);font-weight:500;font-size:12.5px}
+@media(max-width:680px){.others{grid-template-columns:1fr}.gallery img{width:160px}}
+footer{margin-top:30px;border-top:1px solid var(--line);padding:26px 0 calc(26px + env(safe-area-inset-bottom));color:var(--muted);font-size:13.5px}
+footer a{color:var(--muted);margin-right:14px}
 </style>
 </head>
 <body>
-<img src="ikon.png" alt="">
-<h1>Anadolu Ticaret İmparatorluğu</h1>
-<p>Rize'de küçük bir çay atölyesiyle başla, Anadolu'nun en büyük ticaret holdingini kur. Ilmek Studio.</p>
+<nav><div class="wrap">
+  <a class="brand" href="/"><span class="logo">2026</span>Studyo 2026</a>
+  <div class="links"><a href="/#oyunlar">Oyunlar</a><a href="#destek">Destek</a></div>
+</div></nav>
 
-<h2>Destek</h2>
-<p>Bir sorun mu var, bir önerin mi? <a href="https://github.com/yucehantuna57-creator/yucehantuna57-creator.github.io/issues/new?title=Anadolu%20Ticaret">Bize buradan yaz</a>. En kısa sürede dönüyoruz.</p>
+<header class="hero"><div class="wrap">
+  <div class="top">
+    <img src="/img/anadolu.png" alt="Anadolu Ticaret İmparatorluğu simgesi">
+    <div><h1>Anadolu Ticaret İmparatorluğu</h1><div class="sub">Fabrikanı kur, Anadolu'yu fethet</div></div>
+  </div>
+  <p class="lead">Rize'de küçük bir çay atölyesiyle başla, Anadolu'nun en büyük ticaret holdingini kur. Üretim hattını büyüt, ekibini kur, 10 şehirde 10 farklı ürün üret ve imparatorluğunu büyüt.</p>
+  <div class="chips"><span class="chip new">Çok yakında App Store'da</span><span class="chip">Ücretsiz</span><span class="chip">iPhone</span><span class="chip">Türkçe</span></div>
+  <div class="gallery">
+    <img src="/img/ana_1.jpg" alt="Giriş ekranı" loading="lazy">
+    <img src="/img/ana_2.jpg" alt="Fabrika üretim hattı" loading="lazy">
+    <img src="/img/ana_3.jpg" alt="Anadolu haritası" loading="lazy">
+    <img src="/img/ana_4.jpg" alt="Fabrika temaları" loading="lazy">
+    <img src="/img/ana_5.jpg" alt="Şehirler" loading="lazy">
+  </div>
+</div></header>
 
-<h2>Sık sorulanlar</h2>
-<p><b>Aldığım reklamsız paket kayboldu.</b> Oyunda Ayarlar → Geri yükle'ye bas. Aynı Apple hesabıyla girmiş olman gerekir.</p>
-<p><b>İlerlemem başka telefona geçer mi?</b> Kayıt telefonda tutulur. Uygulamayı silersen ilerleme de silinir.</p>
-<p><b>Reklamlar zorunlu mu?</b> Hayır. Yalnız istersen izlediğin ödüllü reklamlar var.</p>
-<p><b>Satın aldığım elmas gelmedi.</b> Oyunu kapatıp aç; gelmezse yukarıdaki bağlantıdan yaz.</p>
+<main class="wrap">
+<section id="destek">
+  <h2>Destek</h2>
+  <p style="color:var(--muted)">Bir sorun mu var, bir önerin mi? Bize yaz, en kısa sürede dönüyoruz.</p>
+  <a class="btn" href="https://github.com/yucehantuna57-creator/yucehantuna57-creator.github.io/issues/new?title=Anadolu%20Ticaret">Bize yaz</a>
+</section>
 
-<p><a href="gizlilik.html">Gizlilik Politikası</a></p>
+<section class="faq">
+  <h2>Sık sorulanlar</h2>
+  <p><b>Aldığım reklamsız paket kayboldu.</b> Oyunda Ayarlar → Geri yükle'ye bas. Aynı Apple hesabıyla girmiş olman gerekir.</p>
+  <p><b>İlerlemem başka telefona geçer mi?</b> Kayıt telefonda tutulur. Uygulamayı silersen ilerleme de silinir.</p>
+  <p><b>Reklamlar zorunlu mu?</b> Hayır. Yalnız istersen izlediğin ödüllü reklamlar var.</p>
+  <p><b>Satın aldığım elmas gelmedi.</b> Oyunu kapatıp aç; gelmezse yukarıdaki bağlantıdan yaz.</p>
+</section>
+
+<section>
+  <h2>Diğer oyunlarımız</h2>
+  <div class="others">
+    <a class="other" href="/seyyar-kokorecci/"><img src="/img/kokorecci.png" alt=""><span>Seyyar Kokoreççi<small>Sokak lezzeti işletme</small></span></a>
+    <a class="other" href="/knotty-yarn-weave/"><img src="/img/knotty.png" alt=""><span>Knotty: Yarn Weave<small>İp ve kilim bulmacası</small></span></a>
+    <a class="other" href="/printcraft/"><img src="/img/printcraft.png" alt=""><span>Print &amp; Craft Tycoon<small>3D baskı atölyesi</small></span></a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <a href="gizlilik.html">Gizlilik Politikası</a><a href="/">Studyo 2026</a>
+  <p style="margin-top:10px">© 2026 Studyo 2026. App Store, Apple Inc.'in ticari markasıdır.</p>
+</div></footer>
 </body>
 </html>
